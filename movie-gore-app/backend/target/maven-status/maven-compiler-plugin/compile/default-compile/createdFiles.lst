@@ -1,0 +1,6 @@
+com\moviegore\model\Movie.class
+com\moviegore\MovieGoreApplication.class
+com\moviegore\config\CorsConfig$1.class
+com\moviegore\config\CorsConfig.class
+com\moviegore\service\MovieService.class
+com\moviegore\controller\MovieController.class

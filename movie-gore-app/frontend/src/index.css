@@ -1,0 +1,13 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0d0b0e;
+}
+
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+}
